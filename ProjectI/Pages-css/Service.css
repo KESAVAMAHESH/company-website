@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 7px;
+    box-sizing: border-box;
+    padding-top: 10px;
+}
+
+body {
+    font-family: 'italics', Tahoma, Geneva, Verdana, sans-serif;
+    background-color:bisque;
+    padding: 20px; 
+}
+
+
+.service-page {
+    position: relative;
+    width: 100%;
+    min-height: 85vh;
+    border-radius: 40px; 
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+
+.background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient( rgba(245, 245, 220, 0.6),
+        rgba(245, 245, 220, 0.6)), url('../assets/obito-png.png');
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.content-wrapper {
+    text-align: center;
+    max-width: 800px;
+    padding: 50px;
+}
+
+#out-name {
+      font-size: 3.5rem;
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      color:ghostwhite; 
+      text-shadow: 5px 5px 5px black;
+}
+
+#out-slogan{
+    font-size: 1.2rem; 
+    color:burlywood;
+    font-weight: bold; 
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    text-shadow: 3px 3px 3px darkslategray
+}
+
+#out-services {
+    list-style: none; 
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 25px; 
+    margin-top: 20px;
+}
+
+
+#out-services li {
+    background: beige ;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px black;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
+    border: 1px solid gray;
+    cursor: pointer;
+    text-align: left; 
+}
+
+#out-services li:hover {
+    transform: translateY(-12px); 
+    background: #ffffff; 
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2); 
+    border-color: burlywood; 
+}
+
+
+#out-services li h2 {
+    color: #2c3e50;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    padding: 0; 
+}
+
+#out-services li p {
+    color: #555;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    padding: 0; 
+}
